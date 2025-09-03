@@ -1,0 +1,17 @@
+<RCC>
+  <qresource prefix="/qt/qml/TabletScreen/">
+    <file alias="resources.qrc">C:/Users/user/Documents/TabletScreen/resources.qrc</file>
+    <file alias="icons/blood.png">C:/Users/user/Documents/TabletScreen/icons/blood.png</file>
+    <file alias="icons/disinfection.png">C:/Users/user/Documents/TabletScreen/icons/disinfection.png</file>
+    <file alias="icons/firstTabIcon.png">C:/Users/user/Documents/TabletScreen/icons/firstTabIcon.png</file>
+    <file alias="icons/fluid.png">C:/Users/user/Documents/TabletScreen/icons/fluid.png</file>
+    <file alias="icons/fluidbypass.png">C:/Users/user/Documents/TabletScreen/icons/fluidbypass.png</file>
+    <file alias="icons/functions.png">C:/Users/user/Documents/TabletScreen/icons/functions.png</file>
+    <file alias="icons/history.png">C:/Users/user/Documents/TabletScreen/icons/history.png</file>
+    <file alias="icons/patient.png">C:/Users/user/Documents/TabletScreen/icons/patient.png</file>
+    <file alias="icons/secondTabIcon.png">C:/Users/user/Documents/TabletScreen/icons/secondTabIcon.png</file>
+    <file alias="icons/thirdTabIcon.png">C:/Users/user/Documents/TabletScreen/icons/thirdTabIcon.png</file>
+    <file alias="icons/ultrafilteration.png">C:/Users/user/Documents/TabletScreen/icons/ultrafilteration.png</file>
+  </qresource>
+</RCC>
+

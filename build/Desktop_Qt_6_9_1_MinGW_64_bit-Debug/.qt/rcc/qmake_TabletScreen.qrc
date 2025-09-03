@@ -1,0 +1,6 @@
+<RCC>
+  <qresource prefix="/qt/qml/TabletScreen">
+    <file alias="qmldir">C:/Users/user/Documents/TabletScreen/build/Desktop_Qt_6_9_1_MinGW_64_bit-Debug/TabletScreen/qmldir</file>
+  </qresource>
+</RCC>
+

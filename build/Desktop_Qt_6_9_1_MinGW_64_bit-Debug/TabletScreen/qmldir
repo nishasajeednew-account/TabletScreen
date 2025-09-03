@@ -1,0 +1,5 @@
+module TabletScreen
+typeinfo appTabletScreen.qmltypes
+prefer :/qt/qml/TabletScreen/
+depends QtQuick
+

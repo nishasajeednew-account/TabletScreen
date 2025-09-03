@@ -1,0 +1,25 @@
+<RCC>
+    <qresource prefix="/">
+        <file>qml/SidePanel.qml</file>
+        <file>qml/TrapezoidButton.qml</file>
+        <file>qml/Main.qml</file>
+        <file>qml/LayeredButton.qml</file>
+        <file>qml/ValueButtons.qml</file>
+        <file>icons/blood.png</file>
+        <file>icons/disinfection.png</file>
+        <file>icons/firstTabIcon.png</file>
+        <file>icons/fluid.png</file>
+        <file>icons/fluidbypass.png</file>
+        <file>icons/functions.png</file>
+        <file>icons/history.png</file>
+        <file>icons/patient.png</file>
+        <file>icons/secondTabIcon.png</file>
+        <file>icons/thirdTabIcon.png</file>
+        <file>icons/ultrafilteration.png</file>
+        <file>qml/Footer.qml</file>
+        <file>qml/ActionBar.qml</file>
+        <file>qml/BlueButton.qml</file>
+        <file>qml/MeasurementRect.qml</file>
+        <file>qml/DialysisTabView.qml</file>
+    </qresource>
+</RCC>
